@@ -109,6 +109,47 @@ Support
 
 Release Notes
 -------------
+### 13.10.0
+-   Changes
+    - General: Update to Firebase C++ SDK version 13.6.0.
+    - General (Android): Update to Firebase Android BoM version 34.12.0.
+    - General (iOS): Update to Firebase Cocoapods version 12.12.0.
+    - Firebase AI: All Imagen models are deprecated and will shut down as early
+      as June 2026. As a replacement, you can
+      [migrate your apps to use Gemini Image models (the "Nano Banana" models)](https://firebase.google.com/docs/ai-logic/imagen-models-migration).
+    - Firebase AI: Add support for the JsonSchema formatting.
+    - Firebase AI: Add support for simplified object generation with GenerateObjectAsync.
+    - Firebase AI: Add support for automated function calling in Chat with AutoFunctionDeclaration.
+    - Firebase AI: Add support for TemplateChatSession.
+    - Functions: Rewrote internal serialization logic to C#. Removes dependency on internal C++ implementation.
+
+### 13.9.0
+-   Changes
+    - General (Android): Update to Firebase Android BoM version 34.10.0.
+    - General (iOS): Update to Firebase SPM/Cocoapods version 12.10.0.
+    - Firestore (iOS): Fix crash when using Auth or App Check Credentials.
+    - App Check: Updated App Check to support limited-use tokens. This is a
+      breaking change for custom providers, which must now implement the new
+     `GetLimitedUseTokenAsync` method. If a custom provider does not support
+      this feature, it can return a standard token from this method.
+
+### 13.8.0
+-   Changes
+    - Firebase AI: Add `LiveSessionGoingAway` to handle backend closing.
+    - Firebase AI: Add support for `CachedContentTokenCount` and `CacheTokensDetails`
+      in `UsageMetadata`.
+
+### 13.7.0
+-   Changes
+    - General: Update to Firebase C++ SDK version 13.4.0.
+    - General (Android): Update to Firebase Android BoM version 34.8.0.
+    - General (iOS): Update to Firebase Swift Package / Cocoapod version 12.8.0.
+    - General: Update to EDM4U version 1.2.187.
+    - General (iOS): Added support for linking against Swift Packages, instead
+      of Cocoapods, via EDM4U.
+    - Firebase AI: Added support for Thinking Levels, used by Gemini 3 models
+      to define their thinking configuration, instead of Thinking Budget.
+
 ### 13.6.0
 -   Changes
     - General: Update to Firebase C++ SDK version 13.3.0.
